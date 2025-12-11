@@ -1,0 +1,23 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:util="http://www.springframework.org/schema/util"
+    
+    xsi:schemaLocation="http://www.springframework.org/schema/beans
+    
+    http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">
+    <!--getter and setter dependency -->
+    <!--by default scope is singleton -->
+    <bean id="a1" class="com.example.springcoredemo.p1.Holiday" scope="singleton" lazy-init="true">
+   
+    <property name="holidaydate" value="15-08-2025"></property>
+     <property name="holidayname" value="independence days"></property>
+    </bean>
+    <!-- constructor dependency -->
+     <bean id="a2" class="com.example.springcoredemo.p1.Holiday">
+      <constructor-arg name="holidaydate" value="26-01-2025"></constructor-arg>
+    <constructor-arg name="holidayname" value="Republic  days"></constructor-arg>
+   
+    </bean>
+    
+    
+</beans>
